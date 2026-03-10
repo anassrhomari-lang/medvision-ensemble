@@ -1,0 +1,24 @@
+# ── API & Serveur ──────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9       # Multipart form-data (upload fichiers)
+
+# ── Traitement d'images ────────────────────────────────────────────────────────
+opencv-python>=4.9.0.80
+Pillow>=10.3.0
+numpy>=1.26.0
+
+# ── Deep Learning ─────────────────────────────────────────────────────────────
+torch>=2.3.0
+torchvision>=0.18.0
+
+# ── HTTP client (Ollama) ───────────────────────────────────────────────────────
+httpx>=0.27.0
+
+# ── Segmentation Anything Model (base de MedSAM) ──────────────────────────────
+# Installation manuelle requise :
+# pip install git+https://github.com/facebookresearch/segment-anything.git
+# segment-anything n'est pas sur PyPI — à installer séparément (voir README)
+
+# ── Utilitaires ────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0          # Variables d'environnement (optionnel)
